@@ -1,0 +1,5 @@
+# Only the site page is tracked
+/*
+!/.gitignore
+!/index.html
+!/.nojekyll
